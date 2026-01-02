@@ -1,0 +1,14 @@
+# SKart Robots.txt
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Disallow admin/private pages
+Disallow: /api/
+Disallow: /checkout/
+Disallow: /account/
+
+# Sitemap location
+Sitemap: https://skart.com/sitemap.xml
+

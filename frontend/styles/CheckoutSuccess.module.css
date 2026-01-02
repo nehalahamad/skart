@@ -1,0 +1,119 @@
+.page {
+  padding-top: calc(80px + var(--space-4xl));
+  padding-bottom: var(--space-4xl);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.content {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.iconWrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  color: var(--color-success);
+  background: rgba(34, 197, 94, 0.1);
+  border-radius: 50%;
+  margin-bottom: var(--space-xl);
+  animation: scaleIn 0.5s ease;
+}
+
+@keyframes scaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+  animation: fadeIn 0.5s ease 0.2s backwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-2xl);
+  animation: fadeIn 0.5s ease 0.3s backwards;
+}
+
+.orderInfo {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  animation: fadeIn 0.5s ease 0.4s backwards;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-sm) 0;
+}
+
+.infoRow:not(:last-child) {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.infoRow span:first-child {
+  color: var(--color-text-muted);
+}
+
+.infoRow span:last-child {
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.orderId {
+  font-family: var(--font-mono);
+}
+
+.note {
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2xl);
+  animation: fadeIn 0.5s ease 0.5s backwards;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  animation: fadeIn 0.5s ease 0.6s backwards;
+}
+
+.actions .btn {
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .content h1 {
+    font-size: 2rem;
+  }
+}
+
