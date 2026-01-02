@@ -18,17 +18,49 @@ parts/
 sdist/
 var/
 wheels/
+share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
 
 # Django stuff
 *.log
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
-*.pot
 *.pyc
+
+# Flask stuff
+instance/
+.webassets-cache
 
 # Static and media files (if collected locally)
 staticfiles/
@@ -39,13 +71,29 @@ venv/
 ENV/
 env/
 .venv/
+env.bak/
+venv.bak/
 
-# Testing
-.coverage
-.tox
-.nox
-.pytest_cache/
-htmlcov/
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Ruff stuff
+.ruff_cache/
 
 # =========================
 # Node.js / Next.js
@@ -121,4 +169,3 @@ zlocal/
 *.temp
 *.cache
 .cache/
-
