@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="craftGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4A460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D2691E;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#craftGrad1)"/>
+  <ellipse cx="300" cy="400" rx="150" ry="50" fill="#8B4513"/>
+  <path d="M200,400 Q200,200 300,150 Q400,200 400,400" fill="#CD853F"/>
+  <ellipse cx="300" cy="200" rx="30" ry="40" fill="#8B4513"/>
+  <circle cx="270" cy="180" r="8" fill="#000"/>
+  <circle cx="330" cy="180" r="8" fill="#000"/>
+  <path d="M150,400 L170,350 L190,400" fill="#8B4513"/>
+  <path d="M410,400 L430,350 L450,400" fill="#8B4513"/>
+  <text x="300" y="520" font-family="Georgia, serif" font-size="24" fill="#5D3A1A" text-anchor="middle">Terracotta Horse</text>
+</svg>

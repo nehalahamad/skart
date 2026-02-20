@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="jewelGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A0E4E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2D0A30;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#jewelGrad2)"/>
+  <circle cx="220" cy="200" r="40" fill="none" stroke="#FFD700" stroke-width="4"/>
+  <circle cx="220" cy="200" r="25" fill="#228B22"/>
+  <path d="M220,240 L220,350 L180,400 L220,380 L260,400 L220,350" fill="#FFD700"/>
+  <circle cx="380" cy="200" r="40" fill="none" stroke="#FFD700" stroke-width="4"/>
+  <circle cx="380" cy="200" r="25" fill="#228B22"/>
+  <path d="M380,240 L380,350 L340,400 L380,380 L420,400 L380,350" fill="#FFD700"/>
+  <text x="300" y="500" font-family="Georgia, serif" font-size="24" fill="#FFD700" text-anchor="middle">Meenakari Jhumka Earrings</text>
+</svg>

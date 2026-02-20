@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="lehengaGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4A0000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#lehengaGrad1)"/>
+  <path d="M250,150 L350,150 L400,500 L200,500 Z" fill="#FFD700" opacity="0.15"/>
+  <ellipse cx="300" cy="160" rx="60" ry="30" fill="none" stroke="#FFD700" stroke-width="3"/>
+  <rect x="260" y="180" width="80" height="60" fill="none" stroke="#FFD700" stroke-width="2"/>
+  <path d="M200,500 Q300,450 400,500" stroke="#FFD700" fill="none" stroke-width="3"/>
+  <path d="M210,480 Q300,440 390,480" stroke="#FFD700" fill="none" stroke-width="2"/>
+  <text x="300" y="550" font-family="Georgia, serif" font-size="24" fill="#FFD700" text-anchor="middle">Bridal Lehenga</text>
+</svg>

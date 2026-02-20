@@ -6,6 +6,8 @@ const nextConfig = {
     NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL || "https://skart.com",
   },
   images: {
+    // Disable server-side optimization to avoid SSL issues in dev
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
